@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Notion Notes</string>
+    <string name="hint_note_input">Write your note here…</string>
+    <string name="btn_save">Save to Notion</string>
+    <string name="btn_connect">Connect to Notion</string>
+    <string name="btn_disconnect">Disconnect</string>
+    <string name="label_connected">Connected to %s</string>
+    <string name="label_not_connected">Not connected</string>
+    <string name="label_select_database">Select Database</string>
+    <string name="label_select_template">Select Template</string>
+    <string name="label_template_default">Use default template</string>
+    <string name="label_template_specific">Use specific template</string>
+    <string name="label_template_none">No template</string>
+    <string name="label_offline">You\'re offline</string>
+    <string name="label_configuration_incomplete">Please complete Notion setup</string>
+    <string name="msg_save_success">Note saved!</string>
+    <string name="msg_auth_required">Please connect to Notion first</string>
+    <string name="msg_database_required">Please select a database</string>
+    <string name="error_auth_failed">Authentication failed</string>
+    <string name="error_permission_denied">Permission denied. Check your Notion access.</string>
+    <string name="error_not_found">Database or template not found</string>
+    <string name="error_rate_limited">Too many requests. Please wait.</string>
+    <string name="error_server">Server error. Please try again later.</string>
+    <string name="error_network">Network error. Check your connection.</string>
+    <string name="error_unknown">Something went wrong</string>
+    <string name="title_configuration">Configuration</string>
+    <string name="title_settings">Settings</string>
+    <string name="hint_integration_token">Internal Integration Token</string>
+    <string name="hint_token_help">1. Go to notion.so/my-integrations\n2. Create an Internal Integration\n3. Copy the token (starts with ntn_)\n4. Share your database with the integration</string>
+    <string name="error_invalid_token">Invalid token. Token should start with ntn_ or secret_</string>
+    <string name="msg_validating_token">Validating token…</string>
+</resources>

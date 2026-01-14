@@ -1,0 +1,27 @@
+# Kiro
+.kiro/
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# Android/Gradle
+*.iml
+.gradle/
+local.properties
+.idea/
+*.hprof
+build/
+captures/
+.externalNativeBuild/
+.cxx/
+output/
+
+# Keystore (sensitive)
+*.keystore
+*.jks
+
+# Logs
+*.log
